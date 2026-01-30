@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: fw-srt-tool
+Version: 0.1.0
+Summary: Transcribe audio/video to SRT using faster-whisper (CLI).
+Author: LueQing
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: faster-whisper>=1.0.0
+Requires-Dist: tqdm>=4.66.0
+
+# fw-srt-tool
+
+Generate .srt subtitles using faster-whisper.
+
+## Install
+pip install fw-srt-tool
+
+## Usage
+fw-srt input.mp4
+fw-srt input.mp4 -o out.srt
+fw-srt input.mp4 --device cpu --compute-type int8

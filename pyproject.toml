@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fw-srt-tool"                  # PyPI 上的包名（必须唯一）
+version = "0.1.0"
+description = "Transcribe audio/video to SRT using faster-whisper (CLI)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "LueQing" }]
+dependencies = [
+  "faster-whisper>=1.0.0",
+  "tqdm>=4.66.0"
+]
+
+[project.scripts]
+fw-srt = "fw_srt_tool.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

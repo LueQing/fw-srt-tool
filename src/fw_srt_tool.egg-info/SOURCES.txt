@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/fw_srt_tool/__init__.py
+src/fw_srt_tool/cli.py
+src/fw_srt_tool.egg-info/PKG-INFO
+src/fw_srt_tool.egg-info/SOURCES.txt
+src/fw_srt_tool.egg-info/dependency_links.txt
+src/fw_srt_tool.egg-info/entry_points.txt
+src/fw_srt_tool.egg-info/requires.txt
+src/fw_srt_tool.egg-info/top_level.txt
